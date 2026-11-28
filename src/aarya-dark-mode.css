@@ -1,0 +1,41 @@
+/* Final dark-theme layer: keeps the finance palette cohesive and the case studies legible. */
+:root[data-theme="dark"] {
+  --bg: #10231c;
+  --surface: #193229;
+  --alt: #1f3c31;
+  --ink: #edf6f0;
+  --muted: #c5d7cc;
+  --accent: #a8d9bb;
+  --accent-hover: #dcf2e4;
+  --accent-soft: #294d3e;
+  --border: #466557;
+  --on: #10231c;
+}
+
+:root[data-theme="dark"] .project.featured {
+  background: #17382d;
+  color: #f4fbf6;
+  border: 1px solid #4e7765;
+}
+
+:root[data-theme="dark"] .project.featured > p:not(.project-type),
+:root[data-theme="dark"] .project.featured .case-details dd {
+  color: #d7e9dd;
+}
+
+:root[data-theme="dark"] .project.featured .project-type { color: #bce8cb; }
+:root[data-theme="dark"] .project.featured .tags li { background: #315e4b; color: #edf9f1; }
+:root[data-theme="dark"] .project.featured .case-details dt { border-color: #5c876f; }
+
+:root[data-theme="dark"] .skills {
+  background: #142b22;
+}
+
+:root[data-theme="dark"] .work + .skills {
+  background: #142b22;
+}
+
+:root[data-theme="dark"] .skills .skill-grid,
+:root[data-theme="dark"] .skills .skill-grid article {
+  background: #1b352b;
+}
